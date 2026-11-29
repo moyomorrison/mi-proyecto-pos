@@ -1,0 +1,10 @@
+# Entorno
+.env
+
+# Dependencias
+/vendor/
+
+# Logs y basura
+*.log
+.DS_Store
+Thumbs.db
